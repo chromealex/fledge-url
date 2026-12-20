@@ -1,0 +1,4 @@
+[package]
+name = "fledge_url"
+version = "0.1.0"
+capabilities = ""
